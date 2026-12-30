@@ -1,8 +1,8 @@
 const loader = document.getElementById("loading-screen");
-const loadWords = ["Fetching confidence...", "Loading surprise...", "Ready! Let's go~"]
+const loadWords = ["Hang on...", "Fetching confidence"]
 const loadingText = document.getElementById("loading-text");
 let index = 0;
-const activeTitle = "yayy ur back ❤️";
+const activeTitle = "you're back ❤️";
 const inactiveTitle = "WAIT, don't go! 🥺";
 const correctButtons = document.querySelectorAll(".correctBtn");
 const wrongButtons = document.querySelectorAll(".btn");
@@ -79,9 +79,9 @@ window.addEventListener("load", function() {
         setTimeout(() => {
             loader.style.display = "none";
             page1.classList.remove("hidden");
-            fadeIn(page1, 1000);
+            fadeIn(page1, 500);
         }, 500); 
-    }, 6000); 
+    }, 3000); 
 });
 
 document.addEventListener("visibilitychange", () => {
